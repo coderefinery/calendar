@@ -1,0 +1,965 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py 0.8.0.dev0 - http://git.io/lLljaA
+BEGIN:VTIMEZONE
+TZID:/ics.py/2022.2/Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+RDATE:19700329T020000
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+RDATE:19701025T030000
+TZNAME:CET
+END:STANDARD
+LAST-MODIFIED:20260415T103553Z
+X-LIC-LOCATION:Europe/Berlin
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:/ics.py/2020.1/Europe/Helsinki
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+DTSTART:19700329T030000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+RDATE:19700329T030000
+TZNAME:EEST
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+DTSTART:19701025T040000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+RDATE:19701025T040000
+TZNAME:EET
+END:STANDARD
+LAST-MODIFIED:20200620T153818Z
+X-LIC-LOCATION:Europe/Helsinki
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241111T140000
+DURATION:PT30M
+SUMMARY:CodeRefinery team meeting
+UID:cb594636-ac4f-481e-ba1b-5c37e289450c@cb59.org
+DESCRIPTION:Meeting topic: https://coderefinery.org/join/meetings/
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=WEEKLY;UNTIL=20280516T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270303T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:e7129958-45f6-471b-98c1-f6df9e1aebcf@e712.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270303T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:210d14ea-8f64-4889-aa0e-90ac5bfa49af@210d.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270308T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:da30d7dd-9bd2-4f44-93f2-0dbe5876bf70@da30.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270308T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:680e4a4e-54d4-4210-ab3d-3481c60c39d6@680e.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270315T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:9f32401c-64e1-404c-b9aa-ad338ca184ad@9f32.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270315T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:b9caa8f1-edca-45d8-a923-72d51b9e5c97@b9ca.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270309T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Mar 2027) - lessons
+UID:afa559b6-fc6e-4f89-9da6-613c7f3dc948@afa5.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20270311T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270316T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Mar 2027) - lessons
+UID:3cfb9267-eb14-45cf-a752-ef38434f4ae2@3cfb.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20270318T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260916T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Shell crash course
+UID:583d2f45-ea56-4ddb-b30a-87f55c18d6a8@583d.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260916T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Installation help
+UID:a3e61049-72fd-47d6-a96c-f0261e913f44@a3e6.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:CodeRefinery workshop (Sep 2026) - Shell crash course
+UID:a0585a39-96bc-4299-b369-44cb93071110@a058.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260921T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Installation help
+UID:0d8be7f9-aa44-4460-8cfd-7403c50197af@0d8b.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260922T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Sep 2026) - lessons
+UID:04c1e6a8-ae78-4f25-8fd8-9dc17f00aba9@04c1.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20260924T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260929T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Sep 2026) - lessons
+UID:1fb857cb-9822-4040-a8df-caa9dbfc57d3@1fb8.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20261001T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260311T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Shell crash course
+UID:4e9b9369-5261-49e2-82c4-e8c772f5b22e@4e9b.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260311T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Installation help
+UID:b708f02d-d12e-4ae9-ab2c-91715c643452@b708.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:CodeRefinery workshop (Mar 2026) - Shell crash course
+UID:d9973dbf-d6cf-4881-98cb-462640c881d6@d997.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260316T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Installation help
+UID:d84f730f-8749-4f57-9e91-f77bcbd78dff@d84f.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260317T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (March 2026) - lessons
+UID:71fcb504-9c99-46e5-9bd5-ef117db0602b@71fc.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20260319T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260324T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (March 2026) - lessons
+UID:ad98ffa8-96d1-4bc1-aea5-52585a9b658a@ad98.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20260326T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250903T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2025) - Shell crash course
+UID:6aafdd8c-346f-4956-9164-43215bdb72b3@6aaf.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250903T123000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2025) - Installation help
+UID:4f46d09f-ed93-4148-8f2c-74675f105266@4f46.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250908T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2025) - Shell crash course
+UID:41c3a91e-6364-4c18-b6ab-bd309d67b116@41c3.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250908T123000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2025) - Installation help
+UID:9360b467-5de1-4fc9-bf94-a2c20650303b@9360.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250909T110000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery Sep/Oct 25 workshop
+UID:b749412f-9220-4e8a-966d-df17a7ef6f19@b749.org
+DESCRIPTION:CodeRefinery workshop: 
+ https://coderefinery.github.io/2025-09-09-workshop/
+LOCATION:https://www.twitch.tv/coderefinery
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20250912T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250917T120000
+DURATION:PT3H
+SUMMARY:CodeRefinery Sep/Oct 25 workshop
+UID:66d1d12e-73f2-46f3-a99e-e9bea659b295@66d1.org
+DESCRIPTION:CodeRefinery workshop: 
+ https://coderefinery.github.io/2025-09-09-workshop/
+LOCATION:https://www.twitch.tv/coderefinery
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=WEEKLY;UNTIL=20251023T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250319T130000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2025) - Shell crash course
+UID:b3bbf766-58ef-4ffe-ab9f-b10bb5f8a377@b3bb.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250319T133000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Mar 2025) - Installation help
+UID:c40ab2e0-558f-4b12-bb22-5396339cbbc9@c40a.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250324T133000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2025) - Installation help
+UID:2d03f29d-a5e7-4568-b563-198098360d74@2d03.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250325T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (March 2025) - lessons
+UID:173e7117-b951-4602-b789-79839042c791@173e.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20250327T133000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250401T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (March 2025) - lessons
+UID:8a5a982a-f501-4cd3-97a7-167b7caa108b@8a5a.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20250403T140000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250416T090000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Mar 2025) - bring your own code
+UID:338cd4eb-71b7-441d-9ae5-8e4e22b7191f@338c.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240813T090000
+DURATION:PT3H
+SUMMARY:CodeRefinery train-the-trainer workshop\, 2024
+UID:9046278b-bd8d-472b-a996-84a32edda3f9@9046.org
+LOCATION:https://coderefinery.github.io/train-the-trainer/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=WEEKLY;UNTIL=20240903T120000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240827T090000
+DURATION:PT7H
+SUMMARY:CodeRefinery workshop\, Chalmers\, Gothenburg\, August 2024
+UID:8214861d-beb9-45a0-ac77-0821e41b867a@8214.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20240829T160000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240828T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - onboarding
+UID:7b52ece5-36db-4d10-b016-17632c02e837@7b52.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240830T100000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - onboarding
+UID:152d3ac1-fbab-42c0-985f-53016954c9ca@152d.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240904T120000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - install help
+UID:2ac03aef-fabd-48f6-bbfd-eefc10d2d557@2ac0.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240905T120000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - install help
+UID:6935690c-d4c2-4c3c-bb4d-1af2c4b38e03@6935.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240910T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (Sep 2024) - lessons
+UID:af476933-cd40-49d8-b4ab-11da1e3a9132@af47.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20240912T133000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240917T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (Sep 2024) - lessons
+UID:4bf8e4f6-23e2-46ba-b877-9412ff409c7f@4bf8.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20240919T140000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241022T140000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Sep 2024) - bring your own code session
+UID:dcc90508-be4b-475f-8036-b90aba09be63@dcc9.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241029T120000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Sep 2024) - bring your own code session
+UID:ba897a77-d4f5-4225-99cd-141822128477@ba89.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241008T085000
+DURATION:PT3H10M
+SUMMARY:Build Systems Hackathon\, October 2024
+UID:86e25c08-2648-4c12-a871-660ef47e115d@86e2.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20241010T120000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241015T090000
+DURATION:PT7H
+SUMMARY:Build Systems Hackathon\, October 2024
+UID:f04bdcda-9e23-4f85-bd16-d12ca79269d6@f04b.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20261206T143215Z
+RRULE:FREQ=DAILY;UNTIL=20241017T160000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241217T090000
+DURATION:PT3H
+SUMMARY:CodeRefinery Open House - Reproducible Research
+UID:a99a0e7d-68e8-45fa-aecc-e3ab9b236d69@a99a.org
+DESCRIPTION:CodeRefinery Open House\n\nCome to discuss and work on open 
+ topics related to reproducible research lessons\, i.e. week 2 of the 
+ CodeRefinery workshop. You can also ask us about anything or\ndiscuss new 
+ ideas.\n\nConnection details: https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250114T090000
+DURATION:PT3H
+SUMMARY:CodeRefinery Open House - Git masterclass
+UID:e4af973b-7477-4f87-8cd6-673e710ab688@e4af.org
+DESCRIPTION:CodeRefinery Open House\n\nThis discussion is intended to see 
+ what is already out there\, what\nactually "advanced git" means to 
+ different people and what kind of\ntraining and materials are missing and 
+ how we can work together to fill\npotential gaps.\n\nNotes and connection 
+ details:\n  https://hackmd.io/@coderefinery/oh_git_masterclass
+LOCATION:https://hackmd.io/@coderefinery/oh_git_masterclass
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250211T090000
+DURATION:PT3H
+SUMMARY:CodeRefinery Open House - lesson material updates
+UID:959c3941-b289-4672-b508-64b0878284cd@959c.org
+DESCRIPTION:CodeRefinery Open House\n\nCome to discuss and work on topics 
+ related our workshop lesson materials. \nYou can also ask us about 
+ anything or discuss new ideas.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250305T100000
+DURATION:PT3H
+SUMMARY:CodeRefinery Open House - workshop co-work
+UID:52204ba9-0cb8-49f3-a72e-028fab4d7ce9@5220.org
+DESCRIPTION:CodeRefinery Open House\n\nCome to discuss and work on topics 
+ related our workshop: lesson materials\, technical details\, contributing.
+  \nYou can also ask us about anything or discuss new ideas.\n\nConnection 
+ details: https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250317T100000
+DURATION:PT3H
+SUMMARY:CodeRefinery Open House - workshop co-work
+UID:a5a15b0c-66d8-4e21-a40c-276dc183d1c7@a5a1.org
+DESCRIPTION:CodeRefinery Open House\n\nCome to discuss and work on topics 
+ related our workshop: lesson materials\, technical details\, contributing.
+  \nYou can also ask us about anything or discuss new ideas.\n\nConnection 
+ details: https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241216T140000
+DURATION:PT30M
+SUMMARY:CodeRefinery ambassador call
+UID:339ffcbd-1fdb-4bf2-a43a-8a1855ddf9ee@339f.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250103T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:1ef2e4b4-5b19-46ec-85ca-97f9e52c2c19@1ef2.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250310T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:93df42f4-d271-4892-a4cc-2453a068fc57@93df.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250630T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:2026fb5e-06a0-4f9f-a2b6-4dc0520eb4b1@2026.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250825T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:6ebe2123-7703-4db3-b5b0-aae5967ff476@6ebe.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20251006T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:7d68ef4b-c5a1-42b2-ac68-56bfeb75b858@7d68.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20251117T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery ambassador call
+UID:dfeba57f-e29f-4c60-9d0f-2977bd7faa1b@dfeb.org
+DESCRIPTION:Details and agenda will appear here just before the meeting: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20261206T143215Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220607T120000
+DURATION:PT4H
+SUMMARY:Scientific Computing Kickstart (+HPC kickstart)
+UID:e0c03c28-3350-4c3f-b60f-6bf073455626@e0c0.org
+DESCRIPTION:https://scicomp.aalto.fi/training/scip/kickstart-
+ summer-2022/\n\nDay 1:\n\n  This course is a general introduction to 
+ computational\n  researchers. The point is to serve as a guide to your 
+ career:\n  a map to the types of resources that are available and skills\n
+   you may need in your career\, so that you can be prepared when\n  you 
+ need more in the future. There will also be topics related\n  to using 
+ these resources. Aalto University is used in some\n  examples\, but all 
+ parts are designed to be useful no matter\n  where you are now.\n\n  This 
+ course is especially suitable to new researchers or\n  students trying to 
+ understand computational/data analysis\n  options available to them. It 
+ won’t go into anything too deep\,\n  but will provide you with a good 
+ background for your next\n  steps: you will know what resources are 
+ available and know the\n  next steps to use them.\n\nDay 2-3:\n\n  
+ Scientific Computing Kickstart is a three × half day course\n  for 
+ researchers to get started with scientific computing (day\n  1) and high-
+ performance computing (HPC) clusters (day 2). We\n  will take you from 
+ being a new user to being competent to run\n  your code at a larger scale 
+ than you could before. (However\,\n  we don’t cover application-specific 
+ matters beyond some\n  Python/R/Matlab basics or focus on the high-
+ performance part:\n  but this is an easy next step after this course).\n\n
+   This course is good for any researcher who thinks they may\n  need to 
+ scale up to larger resources in the next six months\,\n  in any field. 
+ Even if you don’t use computing clusters\, you\n  will be better prepared 
+ to understand how computing works on\n  other systems. If you are a 
+ student\, this is an investment in\n  your skills. By the end of the 
+ course you get the hints\, ready\n  solutions and copy/paste examples on 
+ how to find\, run and\n  monitor your applications\, and manage your data.
+  In addition\n  to how to optimize your workflow in terms of filesystem\n
+   traffic\, memory usage etc.
+LOCATION:https://twitch.tv/coderefinery
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220609T120000
+DURATION:PT4H
+SUMMARY:Scientific Computing Kickstart (+HPC kickstart)
+UID:bf20e576-061f-4437-ae5c-357fe2a49115@bf20.org
+DESCRIPTION:https://scicomp.aalto.fi/training/scip/kickstart-
+ summer-2022/\n\nDay 1:\n\n  This course is a general introduction to 
+ computational\n  researchers. The point is to serve as a guide to your 
+ career:\n  a map to the types of resources that are available and skills\n
+   you may need in your career\, so that you can be prepared when\n  you 
+ need more in the future. There will also be topics related\n  to using 
+ these resources. Aalto University is used in some\n  examples\, but all 
+ parts are designed to be useful no matter\n  where you are now.\n\n  This 
+ course is especially suitable to new researchers or\n  students trying to 
+ understand computational/data analysis\n  options available to them. It 
+ won’t go into anything too deep\,\n  but will provide you with a good 
+ background for your next\n  steps: you will know what resources are 
+ available and know the\n  next steps to use them.\n\nDay 2-3:\n\n  
+ Scientific Computing Kickstart is a three × half day course\n  for 
+ researchers to get started with scientific computing (day\n  1) and high-
+ performance computing (HPC) clusters (day 2). We\n  will take you from 
+ being a new user to being competent to run\n  your code at a larger scale 
+ than you could before. (However\,\n  we don’t cover application-specific 
+ matters beyond some\n  Python/R/Matlab basics or focus on the high-
+ performance part:\n  but this is an easy next step after this course).\n\n
+   This course is good for any researcher who thinks they may\n  need to 
+ scale up to larger resources in the next six months\,\n  in any field. 
+ Even if you don’t use computing clusters\, you\n  will be better prepared 
+ to understand how computing works on\n  other systems. If you are a 
+ student\, this is an investment in\n  your skills. By the end of the 
+ course you get the hints\, ready\n  solutions and copy/paste examples on 
+ how to find\, run and\n  monitor your applications\, and manage your data.
+  In addition\n  to how to optimize your workflow in terms of filesystem\n
+   traffic\, memory usage etc.
+LOCATION:https://twitch.tv/coderefinery
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220610T120000
+DURATION:PT4H
+SUMMARY:Scientific Computing Kickstart (+HPC kickstart)
+UID:b798354f-8591-49c7-95e3-7893cc909db0@b798.org
+DESCRIPTION:https://scicomp.aalto.fi/training/scip/kickstart-
+ summer-2022/\n\nDay 1:\n\n  This course is a general introduction to 
+ computational\n  researchers. The point is to serve as a guide to your 
+ career:\n  a map to the types of resources that are available and skills\n
+   you may need in your career\, so that you can be prepared when\n  you 
+ need more in the future. There will also be topics related\n  to using 
+ these resources. Aalto University is used in some\n  examples\, but all 
+ parts are designed to be useful no matter\n  where you are now.\n\n  This 
+ course is especially suitable to new researchers or\n  students trying to 
+ understand computational/data analysis\n  options available to them. It 
+ won’t go into anything too deep\,\n  but will provide you with a good 
+ background for your next\n  steps: you will know what resources are 
+ available and know the\n  next steps to use them.\n\nDay 2-3:\n\n  
+ Scientific Computing Kickstart is a three × half day course\n  for 
+ researchers to get started with scientific computing (day\n  1) and high-
+ performance computing (HPC) clusters (day 2). We\n  will take you from 
+ being a new user to being competent to run\n  your code at a larger scale 
+ than you could before. (However\,\n  we don’t cover application-specific 
+ matters beyond some\n  Python/R/Matlab basics or focus on the high-
+ performance part:\n  but this is an easy next step after this course).\n\n
+   This course is good for any researcher who thinks they may\n  need to 
+ scale up to larger resources in the next six months\,\n  in any field. 
+ Even if you don’t use computing clusters\, you\n  will be better prepared 
+ to understand how computing works on\n  other systems. If you are a 
+ student\, this is an investment in\n  your skills. By the end of the 
+ course you get the hints\, ready\n  solutions and copy/paste examples on 
+ how to find\, run and\n  monitor your applications\, and manage your data.
+  In addition\n  to how to optimize your workflow in terms of filesystem\n
+   traffic\, memory usage etc.
+LOCATION:https://twitch.tv/coderefinery
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220425T120000
+DURATION:PT2H
+SUMMARY:Software design for scientific computing
+UID:1917b187-0a7d-4cc2-a7d6-399b4890bb8f@1917.org
+DESCRIPTION:More info at: https://scicomp.aalto.fi/training/scip/software-
+ design-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220503T100000
+DURATION:PT4H
+SUMMARY:Software design for scientific computing
+UID:3002e246-8cb6-478c-a793-50331ab7d4ac@3002.org
+DESCRIPTION:More info at: https://scicomp.aalto.fi/training/scip/software-
+ design-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220509T100000
+DURATION:PT5H
+SUMMARY:Software design for scientific computing
+UID:5c8af1de-9644-4801-aabc-fa86a7a71245@5c8a.org
+DESCRIPTION:More info at: https://scicomp.aalto.fi/training/scip/software-
+ design-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220404T120000
+DURATION:PT3H
+SUMMARY:Hands-on Data Anonymization
+UID:9dffae20-2b31-44d6-849e-ef7a6adb640b@9dff.org
+DESCRIPTION:Here you can register for our "Hands-on Data Anonymization 
+ 2022" More info at: https://scicomp.aalto.fi/training/scip/data-
+ anonymization-workshop-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220406T120000
+DURATION:PT3H
+SUMMARY:Hands-on Data Anonymization
+UID:30e816f9-71b2-42c5-9d25-f353b6ee55d9@30e8.org
+DESCRIPTION:Here you can register for our "Hands-on Data Anonymization 
+ 2022" More info at: https://scicomp.aalto.fi/training/scip/data-
+ anonymization-workshop-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220420T120000
+DURATION:PT3H
+SUMMARY:Debugging with Python\, Matlab\, C/C++\, Julia\, and R
+UID:4d21ddaf-469d-432f-abde-db75420c2191@4d21.org
+DESCRIPTION:Introduction to Debugging with Python\, Matlab\, and C/C++ 
+ April 2022. This is an online course available to anyone with an internet 
+ connection.\nhttps://scicomp.aalto.fi/training/scip/debugging-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220421T120000
+DURATION:PT3H
+SUMMARY:Debugging with Python\, Matlab\, C/C++\, Julia\, and R
+UID:3b72f886-fb85-4942-acfc-b3175a8e771f@3b72.org
+DESCRIPTION:Introduction to Debugging with Python\, Matlab\, and C/C++ 
+ April 2022. This is an online course available to anyone with an internet 
+ connection.\nhttps://scicomp.aalto.fi/training/scip/debugging-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220422T120000
+DURATION:PT3H
+SUMMARY:Debugging with Python\, Matlab\, C/C++\, Julia\, and R
+UID:8376af98-f5d5-4451-87a5-0ba25316f331@8376.org
+DESCRIPTION:Introduction to Debugging with Python\, Matlab\, and C/C++ 
+ April 2022. This is an online course available to anyone with an internet 
+ connection.\nhttps://scicomp.aalto.fi/training/scip/debugging-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220425T120000
+DURATION:PT3H
+SUMMARY:Debugging with Python\, Matlab\, C/C++\, Julia\, and R
+UID:1fb57323-516e-44c4-8e34-4be69fe3ad8c@1fb5.org
+DESCRIPTION:Introduction to Debugging with Python\, Matlab\, and C/C++ 
+ April 2022. This is an online course available to anyone with an internet 
+ connection.\nhttps://scicomp.aalto.fi/training/scip/debugging-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220426T120000
+DURATION:PT3H
+SUMMARY:Debugging with Python\, Matlab\, C/C++\, Julia\, and R
+UID:7f8e587c-80f9-41a8-9253-c04772824c5d@7f8e.org
+DESCRIPTION:Introduction to Debugging with Python\, Matlab\, and C/C++ 
+ April 2022. This is an online course available to anyone with an internet 
+ connection.\nhttps://scicomp.aalto.fi/training/scip/debugging-2022/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220322T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:46330941-7f6f-4b88-97e1-a0e5031fd79b@4633.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220323T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:dbf5f98c-ad33-4dfe-929e-bfa2a442b6d5@dbf5.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220324T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:b9abba81-5789-411a-8f06-e9bea3d1de67@b9ab.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220329T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:92546184-2f5d-479d-aca8-9a0341243010@9254.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220330T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:f4ea82fd-0546-4469-ab3e-7f8abbd52b5b@f4ea.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220331T100000
+DURATION:PT3H30M
+SUMMARY:Code Refinery Workshop
+UID:a268cd36-034d-40dd-a4f0-3f10644e97ce@a268.org
+DESCRIPTION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220321T120000
+DURATION:PT3H
+SUMMARY:Linux Shell Scripting
+UID:1bd6ea5e-f4c4-4268-9542-4cb632797b81@1bd6.org
+DESCRIPTION:Did you know that SLURM batch script is a regular BASH shell 
+ script mostly? Did you know that when you login to Triton (our computer 
+ cluster) your terminal is a fully enabled shell scripting environment? Do 
+ you want to know how to create an alias\, a function\, how to use loops 
+ and traps in a shell\, work with variables and arrays? This course is 
+ oriented on those who want to start using BASH programming fully and use 
+ terminal efficiently.\nWe expect that course participants are familiar 
+ with the shell basics (experience with BASH\, ZSH\, etc). We somewhat 
+ touch the Part 1 of the Linux Shell tutorial\, and continue to Part 2. 
+ Though we expect that participant knows how to create a directory and can 
+ edit file from the linux shell command line. We will be scripting a lot\, 
+ there will be lots of demos and real practicing.location: Online\, 
+ register for connection 
+ details\nhttps://scicomp.aalto.fi/training/scip/shell-scripting/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220325T120000
+DURATION:PT3H
+SUMMARY:Linux Shell Scripting
+UID:7120965a-9672-4e41-8a82-cf3122668cd3@7120.org
+DESCRIPTION:Did you know that SLURM batch script is a regular BASH shell 
+ script mostly? Did you know that when you login to Triton (our computer 
+ cluster) your terminal is a fully enabled shell scripting environment? Do 
+ you want to know how to create an alias\, a function\, how to use loops 
+ and traps in a shell\, work with variables and arrays? This course is 
+ oriented on those who want to start using BASH programming fully and use 
+ terminal efficiently.\nWe expect that course participants are familiar 
+ with the shell basics (experience with BASH\, ZSH\, etc). We somewhat 
+ touch the Part 1 of the Linux Shell tutorial\, and continue to Part 2. 
+ Though we expect that participant knows how to create a directory and can 
+ edit file from the linux shell command line. We will be scripting a lot\, 
+ there will be lots of demos and real practicing.location: Online\, 
+ register for connection 
+ details\nhttps://scicomp.aalto.fi/training/scip/shell-scripting/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220328T120000
+DURATION:PT3H
+SUMMARY:Linux Shell Scripting
+UID:2fc4e67e-1c2c-421c-a999-05ccbd212f23@2fc4.org
+DESCRIPTION:Did you know that SLURM batch script is a regular BASH shell 
+ script mostly? Did you know that when you login to Triton (our computer 
+ cluster) your terminal is a fully enabled shell scripting environment? Do 
+ you want to know how to create an alias\, a function\, how to use loops 
+ and traps in a shell\, work with variables and arrays? This course is 
+ oriented on those who want to start using BASH programming fully and use 
+ terminal efficiently.\nWe expect that course participants are familiar 
+ with the shell basics (experience with BASH\, ZSH\, etc). We somewhat 
+ touch the Part 1 of the Linux Shell tutorial\, and continue to Part 2. 
+ Though we expect that participant knows how to create a directory and can 
+ edit file from the linux shell command line. We will be scripting a lot\, 
+ there will be lots of demos and real practicing.location: Online\, 
+ register for connection 
+ details\nhttps://scicomp.aalto.fi/training/scip/shell-scripting/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220401T120000
+DURATION:PT3H
+SUMMARY:Linux Shell Scripting
+UID:1abcf9ed-159b-48e7-bb12-718cfab03117@1abc.org
+DESCRIPTION:Did you know that SLURM batch script is a regular BASH shell 
+ script mostly? Did you know that when you login to Triton (our computer 
+ cluster) your terminal is a fully enabled shell scripting environment? Do 
+ you want to know how to create an alias\, a function\, how to use loops 
+ and traps in a shell\, work with variables and arrays? This course is 
+ oriented on those who want to start using BASH programming fully and use 
+ terminal efficiently.\nWe expect that course participants are familiar 
+ with the shell basics (experience with BASH\, ZSH\, etc). We somewhat 
+ touch the Part 1 of the Linux Shell tutorial\, and continue to Part 2. 
+ Though we expect that participant knows how to create a directory and can 
+ edit file from the linux shell command line. We will be scripting a lot\, 
+ there will be lots of demos and real practicing.location: Online\, 
+ register for connection 
+ details\nhttps://scicomp.aalto.fi/training/scip/shell-scripting/
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220308T100000
+DURATION:PT3H
+SUMMARY:MPI introduction
+UID:4d094d62-74d0-416e-8413-258a1cd9ac39@4d09.org
+DESCRIPTION:In this introduction to MPI programming we are going to cover 
+ all the basic functionalities of the API\,\nand see how these are applied 
+ to real problems. Starting from simple\, well-established algorithms\, 
+ we\nwill build up towards more advanced and realistic examples commonly 
+ found in computational physics and\nchemistry. Finally\, we will explore 
+ how the strengths of OpenMP multithreading and MPI can be combined\nwith 
+ hybrid parallel programming.\nhttps://scicomp.aalto.fi/training/scip/mpi-
+ introduction/
+LOCATION:Online\, register for connection details
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220311T100000
+DURATION:PT3H
+SUMMARY:MPI introduction
+UID:a50c06b3-4133-449a-b1a5-a1248efe6f6d@a50c.org
+DESCRIPTION:In this introduction to MPI programming we are going to cover 
+ all the basic functionalities of the API\,\nand see how these are applied 
+ to real problems. Starting from simple\, well-established algorithms\, 
+ we\nwill build up towards more advanced and realistic examples commonly 
+ found in computational physics and\nchemistry. Finally\, we will explore 
+ how the strengths of OpenMP multithreading and MPI can be combined\nwith 
+ hybrid parallel programming.\nhttps://scicomp.aalto.fi/training/scip/mpi-
+ introduction/
+LOCATION:Online\, register for connection details
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220315T100000
+DURATION:PT3H
+SUMMARY:MPI introduction
+UID:0d08c889-b111-4968-9343-f99c584b151a@0d08.org
+DESCRIPTION:In this introduction to MPI programming we are going to cover 
+ all the basic functionalities of the API\,\nand see how these are applied 
+ to real problems. Starting from simple\, well-established algorithms\, 
+ we\nwill build up towards more advanced and realistic examples commonly 
+ found in computational physics and\nchemistry. Finally\, we will explore 
+ how the strengths of OpenMP multithreading and MPI can be combined\nwith 
+ hybrid parallel programming.\nhttps://scicomp.aalto.fi/training/scip/mpi-
+ introduction/
+LOCATION:Online\, register for connection details
+DTSTAMP:20220331T095810Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20220318T100000
+DURATION:PT3H
+SUMMARY:MPI introduction
+UID:6531a4e0-4c04-4423-aa97-0a25a517d8e5@6531.org
+DESCRIPTION:In this introduction to MPI programming we are going to cover 
+ all the basic functionalities of the API\,\nand see how these are applied 
+ to real problems. Starting from simple\, well-established algorithms\, 
+ we\nwill build up towards more advanced and realistic examples commonly 
+ found in computational physics and\nchemistry. Finally\, we will explore 
+ how the strengths of OpenMP multithreading and MPI can be combined\nwith 
+ hybrid parallel programming.\nhttps://scicomp.aalto.fi/training/scip/mpi-
+ introduction/
+LOCATION:Online\, register for connection details
+DTSTAMP:20220331T095810Z
+END:VEVENT
+NAME:All events, teaching and internal
+X-WR-CALNAME:All events, teaching and internal
+END:VCALENDAR
