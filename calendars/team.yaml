@@ -1,16 +1,16 @@
 name: Team meetings and events
 description: |
-  People who actively contribute.  About one meeting per
-  week (this calendar includes the community calls)
+  People who actively contribute.  About one meeting every 2
+  weeks 
 timezone: Europe/Stockholm
 
 events:
   - summary: "CodeRefinery team meeting"
     location: https://hackmd.io/@coderefinery/team-meeting
-    begin: 2024-11-11 14:00:00
+    begin: 2027-01-11 14:00:00
     duration: { minutes: 30 }
     description: "Meeting topic: https://coderefinery.org/join/meetings/"
     repeat:
-      interval: {weeks: 1}
-      until: 2028-05-16
+      interval: {weeks: 2}
+      until: 2027-12-31
 
