@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py 0.8.0.dev0 - http://git.io/lLljaA
+BEGIN:VTIMEZONE
+TZID:/ics.py/2020.1/Europe/Helsinki
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+DTSTART:19700329T030000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+RDATE:19700329T030000
+TZNAME:EEST
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+DTSTART:19701025T040000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+RDATE:19701025T040000
+TZNAME:EET
+END:STANDARD
+LAST-MODIFIED:20200620T153818Z
+X-LIC-LOCATION:Europe/Helsinki
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20270201T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:441d4a88-e36d-4fbd-85d7-e0bb4aa704a9@441d.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20270412T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:bd576d9d-e98b-403f-ac25-8f9b5d612954@bd57.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20270607T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:12877d6a-d52d-42ac-8d0d-9d654972b0f6@1287.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20270830T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:453eaf21-2cfa-44c2-84d4-fe86082fa862@453e.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20271011T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:489c4f4a-0397-4fd3-85b2-f5937d88f200@489c.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2020.1/Europe/Helsinki:20271122T150000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:42323018-8da1-428b-a27a-d73e7abb761d@4232.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104202Z
+END:VEVENT
+END:VCALENDAR

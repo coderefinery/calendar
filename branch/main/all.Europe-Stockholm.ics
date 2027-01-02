@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py 0.8.0.dev0 - http://git.io/lLljaA
+BEGIN:VTIMEZONE
+TZID:/ics.py/2022.2/Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+RDATE:19700329T020000
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+RDATE:19701025T030000
+TZNAME:CET
+END:STANDARD
+LAST-MODIFIED:20260415T103553Z
+X-LIC-LOCATION:Europe/Berlin
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270111T140000
+DURATION:PT30M
+SUMMARY:CodeRefinery team meeting
+UID:2493aa78-dfc8-4b91-80b6-1e087103ff98@2493.org
+DESCRIPTION:Meeting topic: https://coderefinery.org/join/meetings/
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=WEEKLY;INTERVAL=2;UNTIL=20271231T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270303T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:0d1a6f7c-90a3-4e41-9b2c-6f813c75cb38@0d1a.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270303T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:4c8cbfb9-92bf-42b1-b4ab-0f9216d08f51@4c8c.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270308T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:e34471d9-63bb-4079-b699-e9b25e4d802d@e344.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270308T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:a01175be-2235-416f-b805-fa5d07ce3136@a011.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270315T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Shell crash course
+UID:4de28a3b-abe8-48a6-8cd0-146ca83a0332@4de2.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270315T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2027) - Installation help
+UID:0deaed11-59a1-4b9b-9d24-8fd4eac58710@0dea.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270309T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Mar 2027) - lessons
+UID:2488a082-e4d5-43c7-b7c6-b9f0aadc3c3a@2488.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20270311T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270316T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Mar 2027) - lessons
+UID:f84ad435-8b76-42e0-9c84-275b1357534a@f84a.org
+LOCATION:https://coderefinery.github.io/2027-03-09-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20270318T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260916T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Shell crash course
+UID:f3330620-52e1-4f98-bed8-7bbcdd60547d@f333.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260916T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Installation help
+UID:677ce6c3-8b86-476c-8649-74d3aa0bbf5d@677c.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:CodeRefinery workshop (Sep 2026) - Shell crash course
+UID:7f4dc6fb-1a49-478c-820a-b2d82f6e5401@7f4d.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260921T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Sep 2026) - Installation help
+UID:d4ddcf17-d9b3-4ac6-8cad-6e0812fdb128@d4dd.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260922T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Sep 2026) - lessons
+UID:13815849-62ec-4755-ac05-b5e4ec9a08d2@1381.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20260924T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260929T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (Sep 2026) - lessons
+UID:53951ec4-7118-4cb7-af51-d561343a6a66@5395.org
+LOCATION:https://coderefinery.github.io/2026-09-22-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20261001T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260311T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Shell crash course
+UID:8d6df95b-6616-4587-acf3-a3fad1ee6a72@8d6d.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260311T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Installation help
+UID:042def03-f503-47a3-b4fc-6438051412e2@042d.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:CodeRefinery workshop (Mar 2026) - Shell crash course
+UID:aca7af5c-8729-44b6-8297-b27cb10786b6@aca7.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260316T123000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2026) - Installation help
+UID:978c62cd-aa8b-423a-898b-eaf3ef9e8647@978c.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260317T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (March 2026) - lessons
+UID:b3660396-5817-433e-9444-02f6336cbd9d@b366.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20260319T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20260324T100000
+DURATION:PT5H
+SUMMARY:CodeRefinery workshop (March 2026) - lessons
+UID:d756220d-88f6-41fe-a25d-6ced54c246e1@d756.org
+LOCATION:https://coderefinery.github.io/2026-03-17-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20260326T150000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250903T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2025) - Shell crash course
+UID:90c3b8ed-7958-4d00-8731-86a9a912dc67@90c3.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250903T123000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2025) - Installation help
+UID:4d78f431-6722-477e-8efe-5c2e06380250@4d78.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250908T120000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Sep 2025) - Shell crash course
+UID:afc06b05-2af0-4c16-9013-0980e4fdc1f1@afc0.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250908T123000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2025) - Installation help
+UID:1645b7a4-9826-4f30-8dbb-1f93149684dd@1645.org
+LOCATION:https://coderefinery.github.io/2025-09-09-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250909T110000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery Sep/Oct 25 workshop
+UID:ea538c8a-dbef-44c8-8899-a4c68450051a@ea53.org
+DESCRIPTION:CodeRefinery workshop: 
+ https://coderefinery.github.io/2025-09-09-workshop/
+LOCATION:https://www.twitch.tv/coderefinery
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20250912T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250917T120000
+DURATION:PT3H
+SUMMARY:CodeRefinery Sep/Oct 25 workshop
+UID:eee330e9-e0bc-4004-b206-1a8d8b00ad2f@eee3.org
+DESCRIPTION:CodeRefinery workshop: 
+ https://coderefinery.github.io/2025-09-09-workshop/
+LOCATION:https://www.twitch.tv/coderefinery
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=WEEKLY;UNTIL=20251023T000000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250319T130000
+DURATION:PT30M
+SUMMARY:CodeRefinery workshop (Mar 2025) - Shell crash course
+UID:730876c1-1390-48ee-a396-5889d1aefd44@7308.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250319T133000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Mar 2025) - Installation help
+UID:c213a2ac-cca4-43a4-89f0-0e6ab2595236@c213.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250324T133000
+DURATION:PT1H30M
+SUMMARY:CodeRefinery workshop (Mar 2025) - Installation help
+UID:92d8f011-845b-46f9-8243-f2080b61121c@92d8.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250325T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (March 2025) - lessons
+UID:9ef13c9a-d58b-433c-81cf-0a174d905d00@9ef1.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20250327T133000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250401T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (March 2025) - lessons
+UID:a750ea4c-402e-47c8-acd4-9603171e8a0f@a750.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20250403T140000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20250416T090000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Mar 2025) - bring your own code
+UID:f42b573b-3d51-4b9e-93c3-7da49246f269@f42b.org
+LOCATION:https://coderefinery.github.io/2025-03-25-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240813T090000
+DURATION:PT3H
+SUMMARY:CodeRefinery train-the-trainer workshop\, 2024
+UID:1734e154-d9e6-4348-adf6-65ae0b08a92e@1734.org
+LOCATION:https://coderefinery.github.io/train-the-trainer/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=WEEKLY;UNTIL=20240903T120000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240827T090000
+DURATION:PT7H
+SUMMARY:CodeRefinery workshop\, Chalmers\, Gothenburg\, August 2024
+UID:10fc30dc-bb77-4edb-a51e-bbfaa58cb3a6@10fc.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20240829T160000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240828T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - onboarding
+UID:10c9f3f4-6fab-4ef3-a657-69801229ca4f@10c9.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240830T100000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - onboarding
+UID:c16ed3c0-221d-4bf8-95c5-a4c54927b932@c16e.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240904T120000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - install help
+UID:76c33f1b-55ed-4a15-9478-77126ab96968@76c3.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240905T120000
+DURATION:PT1H
+SUMMARY:CodeRefinery workshop (Sep 2024) - install help
+UID:defcf066-f587-4654-a62f-79b023013283@defc.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240910T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (Sep 2024) - lessons
+UID:d0de7ac8-9ef8-4080-b0f9-e6875b3b13fa@d0de.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20240912T133000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20240917T090000
+DURATION:PT4H30M
+SUMMARY:CodeRefinery workshop (Sep 2024) - lessons
+UID:6f11af90-a178-4d32-a8fc-eb9c6d27c616@6f11.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20240919T140000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241022T140000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Sep 2024) - bring your own code session
+UID:666a8aab-753f-491b-92f8-4d7a9bec03d7@666a.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241029T120000
+DURATION:PT2H
+SUMMARY:CodeRefinery workshop (Sep 2024) - bring your own code session
+UID:e8cd895d-a937-4fe0-b775-358e291f421d@e8cd.org
+LOCATION:https://coderefinery.github.io/2024-09-10-workshop/
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241008T085000
+DURATION:PT3H10M
+SUMMARY:Build Systems Hackathon\, October 2024
+UID:8bfb0d64-8909-407a-b191-598ac511fbab@8bfb.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20241010T120000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20241015T090000
+DURATION:PT7H
+SUMMARY:Build Systems Hackathon\, October 2024
+UID:52400754-e9af-4e5b-b05d-9cb6891084e9@5240.org
+LOCATION:https://coderefinery.org/workshops/upcoming/
+DTSTAMP:20270102T104201Z
+RRULE:FREQ=DAILY;UNTIL=20241017T160000
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270201T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:aef56db0-0312-41d1-9a67-f6eb097c2a11@aef5.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270412T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:288a08a9-6dd6-41e8-a6a9-cc5dcad468bf@288a.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270607T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:6d93ac83-0592-4563-96ae-598d49539dd4@6d93.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20270830T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:6f20c53a-49e5-4f46-ae5b-8ac71bbd4376@6f20.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20271011T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:29926768-f49c-4530-aae2-bc570f170b42@2992.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=/ics.py/2022.2/Europe/Berlin:20271122T140000
+DURATION:PT1H
+SUMMARY:CodeRefinery Open House
+UID:e76723af-9b3a-44e4-91a1-8de5f3eb820a@e767.org
+DESCRIPTION:CodeRefinery Open House\n\nJoin us to hear the latest news from
+  CodeRefinery\, ask us anything\, and\nwork together on open topics. New 
+ ideas are always welcome.\n\nConnection details: 
+ https://hackmd.io/@coderefinery/team-meeting
+LOCATION:https://hackmd.io/@coderefinery/team-meeting
+DTSTAMP:20270102T104201Z
+END:VEVENT
+END:VCALENDAR
